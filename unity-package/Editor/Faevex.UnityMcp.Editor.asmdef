@@ -1,0 +1,6 @@
+{
+  "name": "Faevex.UnityMcp.Editor",
+  "rootNamespace": "Faevex.UnityMcp",
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true
+}
