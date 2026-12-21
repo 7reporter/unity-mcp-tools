@@ -1,0 +1,10 @@
+{
+  "name": "unity-mcp-tools-local",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local, opt-in MCP bridge for Unity Editor scene automation",
+  "engines": {"node": ">=20"},
+  "scripts": {"start": "node server/index.mjs", "test": "node --test"},
+  "license": "MIT"
+}
