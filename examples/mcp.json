@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "unity": {
+      "command": "node",
+      "args": [
+        "/ABSOLUTE/PATH/Unity-MCP-Tools/server/index.mjs",
+        "--project",
+        "/ABSOLUTE/PATH/MyUnityProject"
+      ]
+    }
+  }
+}
